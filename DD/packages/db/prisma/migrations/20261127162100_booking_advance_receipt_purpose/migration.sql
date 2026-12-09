@@ -1,0 +1,4 @@
+CREATE TYPE "ReceiptPurpose" AS ENUM ('GENERAL', 'BOOKING_ADVANCE');
+
+ALTER TABLE "Receipt"
+ADD COLUMN "purpose" "ReceiptPurpose" NOT NULL DEFAULT 'GENERAL';

@@ -1,0 +1,1 @@
+ALTER TABLE "FollowUp" ADD COLUMN "customFields" JSONB NOT NULL DEFAULT '{}';

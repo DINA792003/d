@@ -1,1 +1,19 @@
 .DS_Store
+
+# Environment secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies and generated files
+**/node_modules/
+**/.next/
+**/dist/
+**/build/
+**/coverage/
+
+# Temporary backup files
+*.bak-*
+
+# macOS files
+.DS_Store
